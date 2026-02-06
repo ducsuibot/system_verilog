@@ -6,12 +6,12 @@ Mạch hoạt động với chu kỳ **5 giây** (nhờ bộ chia xung) để d�
 
 ## FSM Diagram
 <p align="center">
-  <img src="Sequence_Detector%20_110101_Overlapping/image.png" width="400">
+  <img src="image.png" width="400">
 </p>
 
 ## Demo on FPGA
 <p align="center">
-  <img src="Sequence_Detector%20_110101_Overlapping/video.gif" width="500">
+  <img src="video.gif" width="500">
 </p>
 
 ## Source Files
