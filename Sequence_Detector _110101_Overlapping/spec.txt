@@ -1,0 +1,8 @@
+110101 - Mealy
+DLE : chưa có bit nào đúng
+S1: Nhận 1
+S11: Nhận 11
+S110
+S1101
+S11010
+khi 11010 nhận 1 thì z =1(ko cần clk thì đây là mealy) và quay lại
